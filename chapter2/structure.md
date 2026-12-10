@@ -420,7 +420,7 @@ A = Tridiagonal(rand(n,n))
 ```
 What is the ratio of running times for part (a) and (b)?
 
-**(c)** Now perform the experiment of part (b) for $n=2000,2400,2800,\ldots,4000$, keeping the total time for each value of $n$ in a vector. Plot running time as a function of $n$ on a log-log scale. Is the time most like $O(n)$, $O(n^2)$, or $O(n^3)$? (If the answer is unclear, try increasing the number of solves per value of $n$ to 100 or more.)
+**(c)** Now perform the experiment of part (b) for $n=2000,2400,2800,\ldots,4000$, keeping the total time for each value of $n$ in a vector. Plot running time as a function of $n$ on a log-log scale. Is the time most like $O(n)$, $O(n^2)$, or $O(n^3)$? (If the answer is unclear, try increasing the number of solves per value of $n$ by 100 or more.)
 ``````
 
 ``````{exercise}
